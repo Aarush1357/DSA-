@@ -19,9 +19,30 @@ Consistent problem solving to build strong fundamentals for technical interviews
 ## Array
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Aarush1357/DSA-/tree/master/0169-majority-element) |
 | [0704-binary-search](https://github.com/Aarush1357/DSA-/tree/master/0704-binary-search) |
 ## Binary Search
 |  |
 | ------- |
 | [0704-binary-search](https://github.com/Aarush1357/DSA-/tree/master/0704-binary-search) |
+## Hash Table
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Aarush1357/DSA-/tree/master/0169-majority-element) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Aarush1357/DSA-/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Aarush1357/DSA-/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Aarush1357/DSA-/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Aarush1357/DSA-/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
